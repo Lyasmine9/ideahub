@@ -11,6 +11,9 @@ Community idea management platform for CSCC. Members propose ideas, vote and dis
 ## How to Run
 
 ```bash
+git clone https://github.com/Lyasmin9/ideahub.git
+cd ideahub
 npm install
 node seed.js
 node server.js
+
