@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IdeaHub — Public Feed</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Community Ideas, Curated Together</h1>
+        <p>Browse approved club projects, events, and improvements. Vote and join the discussion.</p>
+      </div>
+      <a id="heroProposeBtn" class="btn btn-primary" href="/propose.html">+ Propose an Idea</a>
+    </section>
+
+    <section class="toolbar">
+      <div class="chip-group" id="categoryFilters">
+        <button class="chip active" data-category="">All</button>
+        <button class="chip" data-category="project">🛠 Project</button>
+        <button class="chip" data-category="event">🎉 Event</button>
+        <button class="chip" data-category="improvement">✨ Improvement</button>
+      </div>
+
+      <div style="display:flex; gap:0.6rem; flex-wrap:wrap; align-items:center;">
+        <input id="searchInput" class="search-input" type="search" placeholder="Search ideas..." />
+        <div class="chip-group" id="sortButtons">
+          <button class="chip active" data-sort="recent">🕒 Recent</button>
+          <button class="chip" data-sort="popular">🔥 Popular</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="feedList" class="idea-list">
+      <div class="skeleton"></div>
+      <div class="skeleton"></div>
+    </section>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/feed.js"></script>
+</body>
+</html>

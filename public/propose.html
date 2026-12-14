@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IdeaHub — Propose an Idea</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container narrow">
+    <div class="card">
+      <h1 style="margin-top:0;">Propose a New Idea</h1>
+      <div class="callout callout-info">
+        Your idea starts as <strong>Pending</strong> and will be reviewed by the admin before appearing on the public feed.
+      </div>
+
+      <form id="proposeForm">
+        <div class="form-group">
+          <label>Category</label>
+          <div class="category-grid" id="categoryCards">
+            <div class="cat-card selected" data-val="project">
+              <div>🛠</div>
+              <strong>Project</strong>
+              <small>Build tools, apps, or club tech</small>
+            </div>
+            <div class="cat-card" data-val="event">
+              <div>🎉</div>
+              <strong>Event</strong>
+              <small>Hackathons, workshops, talks</small>
+            </div>
+            <div class="cat-card" data-val="improvement">
+              <div>✨</div>
+              <strong>Improvement</strong>
+              <small>Better club workflows & spaces</small>
+            </div>
+          </div>
+          <input type="hidden" id="category" value="project" />
+        </div>
+
+        <div class="form-group">
+          <label for="title">
+            Title <span id="titleCounter" style="color:var(--muted); font-weight:400;">(0/100)</span>
+          </label>
+          <input id="title" type="text" maxlength="100" required placeholder="e.g. Monthly Hackathon" />
+        </div>
+
+        <div class="form-group">
+          <label for="description">Description</label>
+          <textarea id="description" required placeholder="Explain the goal, who it helps, and how it could run..."></textarea>
+        </div>
+
+        <button class="btn btn-primary" type="submit">Submit for Review</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/propose.js"></script>
+</body>
+</html>

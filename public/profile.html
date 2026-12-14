@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IdeaHub — My Profile</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container narrow">
+    <div id="onboardingCard" class="card" style="margin-bottom:1.25rem; display:none;">
+      <h2 style="margin-top:0;">Getting Started (§6 Member Journey)</h2>
+      <div id="checklistItems" style="display:flex; flex-direction:column; gap:0.4rem;"></div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex; align-items:center; gap:1rem; margin-bottom:1.25rem;">
+        <div id="avatarPreview"></div>
+        <div>
+          <h1 style="margin:0;" id="profileHeading">My Profile</h1>
+          <small id="profileRole" style="color:var(--muted);"></small>
+        </div>
+      </div>
+
+      <form id="profileForm">
+        <div class="form-group">
+          <label for="full_name">Full Name</label>
+          <input id="full_name" type="text" placeholder="Your full name" />
+        </div>
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input id="username" type="text" required />
+        </div>
+        <div class="form-group">
+          <label for="bio">Bio</label>
+          <textarea id="bio" placeholder="Tell club members what you're excited to build..."></textarea>
+        </div>
+        <div class="form-group">
+          <label for="avatar_url">Avatar URL (optional)</label>
+          <input id="avatar_url" type="url" placeholder="https://example.com/avatar.png" />
+        </div>
+        <button class="btn btn-primary" type="submit">Save Profile</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/profile.js"></script>
+</body>
+</html>

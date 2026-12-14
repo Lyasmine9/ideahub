@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IdeaHub — My Ideas</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container">
+    <div class="toolbar">
+      <div>
+        <h1 style="margin:0;">My Ideas</h1>
+        <p style="margin:0; color:var(--muted);">Track review status, edit & resubmit rejected ideas, or withdraw submissions.</p>
+      </div>
+      <a class="btn btn-primary" href="/propose.html">+ Propose Idea</a>
+    </div>
+
+    <div class="chip-group" id="statusTabs" style="margin-bottom:1.15rem;">
+      <button class="chip active" data-status="all">All</button>
+      <button class="chip" data-status="pending">Pending</button>
+      <button class="chip" data-status="approved">Approved</button>
+      <button class="chip" data-status="rejected">Rejected</button>
+      <button class="chip" data-status="archived">Archived</button>
+    </div>
+
+    <section id="myIdeasList" class="idea-list">
+      <div class="skeleton"></div>
+    </section>
+  </main>
+
+  <!-- Edit / Resubmit Modal -->
+  <div id="editModal" class="modal-backdrop">
+    <div class="modal">
+      <h2 style="margin-top:0;">Edit Idea</h2>
+      <div id="editWarning" class="callout callout-warning" style="display:none;"></div>
+      <form id="editForm">
+        <input type="hidden" id="editId" />
+        <div class="form-group">
+          <label for="editTitle">Title</label>
+          <input id="editTitle" type="text" required maxlength="100" />
+        </div>
+        <div class="form-group">
+          <label for="editCategory">Category</label>
+          <select id="editCategory">
+            <option value="project">Project</option>
+            <option value="event">Event</option>
+            <option value="improvement">Improvement</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="editDescription">Description</label>
+          <textarea id="editDescription" required></textarea>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:0.6rem;">
+          <button id="cancelEditBtn" class="btn" type="button">Cancel</button>
+          <button id="saveEditBtn" class="btn btn-primary" type="submit">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/my-ideas.js"></script>
+</body>
+</html>

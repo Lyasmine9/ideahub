@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IdeaHub — Sign Up</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container" style="max-width:480px;">
+    <div class="card">
+      <h1 style="margin-top:0;">Join IdeaHub</h1>
+      <p style="color:var(--muted);">Create your member account to submit ideas and vote.</p>
+
+      <form id="signupForm">
+        <div class="form-group">
+          <label for="full_name">Full Name</label>
+          <input id="full_name" type="text" placeholder="e.g. Sara Ali" />
+        </div>
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input id="username" type="text" required placeholder="e.g. sara" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" required placeholder="sara@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" type="password" required minlength="6" placeholder="At least 6 characters" />
+        </div>
+        <button class="btn btn-primary" style="width:100%;" type="submit">Create Account</button>
+      </form>
+
+      <p style="margin-bottom:0; color:var(--muted); font-size:0.9rem;">
+        Already have an account? <a href="/login.html">Log in</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

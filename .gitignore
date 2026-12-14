@@ -1,0 +1,17 @@
+# Dependencies (can be reinstalled with npm install)
+node_modules/
+
+# Local database (will be recreated by node seed.js)
+ideahub.db
+ideahub.db-journal
+ideahub.db-wal
+ideahub.db-shm
+
+# Environment / secrets
+.env
+
+# Logs and OS junk
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db

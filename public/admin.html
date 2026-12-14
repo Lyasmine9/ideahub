@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IdeaHub — Admin Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="container">
+    <h1 style="margin-top:0;">Admin Dashboard</h1>
+
+    <section id="statsStrip" class="stats-grid"></section>
+
+    <div class="chip-group" id="adminTabs" style="margin-bottom:1.15rem;">
+      <button class="chip active" data-tab="pending">Pending Review</button>
+      <button class="chip" data-tab="published">Approved & Archived</button>
+      <button class="chip" data-tab="comments">Comment Moderation</button>
+    </div>
+
+    <section id="adminContent" class="idea-list">
+      <div class="skeleton"></div>
+    </section>
+  </main>
+
+  <!-- Rejection Reason Modal (BR12) -->
+  <div id="rejectModal" class="modal-backdrop">
+    <div class="modal">
+      <h2 style="margin-top:0;">Reject Idea</h2>
+      <p style="color:var(--muted);">BR12: A rejection reason is required so the author knows what to improve.</p>
+      <form id="rejectForm">
+        <input type="hidden" id="rejectIdeaId" />
+        <div class="form-group">
+          <label for="rejectReason">Rejection Reason</label>
+          <textarea id="rejectReason" required placeholder="Explain why this idea was not approved..."></textarea>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:0.6rem;">
+          <button id="cancelRejectBtn" class="btn" type="button">Cancel</button>
+          <button class="btn btn-danger" type="submit">Reject Idea</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
