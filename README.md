@@ -1,4 +1,4 @@
-# ⚡ IdeaHub — Spark Theme
+# IdeaHub — Spark Theme
 
 Community idea management platform for CSCC. Members propose ideas, vote and discuss. Admin reviews and publishes approved ideas.
 
